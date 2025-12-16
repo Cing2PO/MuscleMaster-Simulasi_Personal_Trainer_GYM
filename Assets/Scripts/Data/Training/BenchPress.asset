@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a11f6a5e6f0e9554f822ae8df2c32a22, type: 3}
+  m_Name: BenchPress
+  m_EditorClassIdentifier: Assembly-CSharp::TrainingStatsGain
+  nama: Latihan kekuatan tubuh bagian atas (dada, bahu depan, trisep) yang dilakukan
+    dengan berbaring di bangku dan mendorong beban (barbel/dumbel) ke atas.
+  description: Deskripsi
+  STRgain: 10
+  STMgain: 5
+  FLXgain: 5
+  CONgain: 7
+  SPDgain: 3
+  FTGgain: 25
+  image: {fileID: 0}
+  ilustrasi: {fileID: 21300000, guid: dfa2412a1493ede4c9b2a52819a5e884, type: 3}

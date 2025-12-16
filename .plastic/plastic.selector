@@ -1,0 +1,3 @@
+repository "GYMtrainerSim/GYMtrainerSim@20067195134034@cloud"
+  path "/"
+    smartbranch "/main/biji"
